@@ -15,7 +15,7 @@ mongoose.connect(
         useUnifiedTopology: true,
     },
     () => {
-        console.log(`Order-Service DB Connected`);
+        console.log(`Order-Services DB Connected`);
     }
 );
 app.use(express.json());
